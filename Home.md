@@ -2,7 +2,7 @@
 
 ## Camera 
 
-### References: 
+### References
 
 * [ITSP Camera Explained](https://youtu.be/aAKwZt3aXQM)<br/>
   Overview of dynamic cameras in ITSP 2D game, with POI, input influence, transitions.
