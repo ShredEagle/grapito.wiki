@@ -1,5 +1,11 @@
 # Grapito Wiki
 
+## Interpolation
+
+### References
+
+* [Smoothstep](https://en.wikipedia.org/wiki/Smoothstep)
+
 ## Camera 
 
 ### References
