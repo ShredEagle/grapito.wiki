@@ -1,5 +1,19 @@
 # Grapito Wiki
 
+## Game design
+
+### Game mode ideas
+
+* Climb-race (with first player pushing the camera). Goal: pushing other candidates out of the lower border.
+  * variant: The up vector rotates.
+* The bottom is lava. Goal: Do not get touched by rising fluids.
+* Duck hunt. Goal: (stationary ?) players must hit the ducks first.
+* Deathmatch: Start with 3 lives, grapple hits decrement them. Goal: Survive.
+* Coin race. Goal: Collect the most coins
+* King of the hill.
+* Parkouuur!
+* Golf: Reach a point with the minimal total amount of rope / start with a limited amount of rope and go as far as possible (or finish a puzzle).
+
 ## Systems and Techniques
 
 ### Interpolation
