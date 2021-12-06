@@ -49,3 +49,6 @@ The selected solution is to have the top-level loop call into a state-machine `u
 ### Visuals & Animation
 
 * [Atropos](https://atroposjs.com/) parallax effects.
+
+### Possible assets 
+* https://craftpix.net/product/destroyed-city-parallax-backgrounds/
