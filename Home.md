@@ -55,7 +55,7 @@ The selected solution is to have the top-level loop call into a state-machine `u
 
 ## Milestones & Follow-up
 
-![Grapito milestones](https://ibb.co/rp9K1gf)
+![Grapito milestones](https://i.ibb.co/2MJ0fwY/Suivi-projet-grapito.png)
 
 ### RIDA
 
