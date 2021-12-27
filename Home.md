@@ -50,8 +50,22 @@ The selected solution is to have the top-level loop call into a state-machine `u
 
 * [Atropos](https://atroposjs.com/) parallax effects.
 
-### Possible assets 
+### Possible assets
+#### Backgrounds 
 * https://craftpix.net/product/destroyed-city-parallax-backgrounds/
+
+#### Main Menu music
+* https://www.dl-sounds.com/royalty-free/80s-countdown/
+* https://www.dl-sounds.com/royalty-free/dash-runner-loop/
+
+#### In-game music
+* https://www.dl-sounds.com/royalty-free/8-bit-arcade4-return/
+* https://www.dl-sounds.com/royalty-free/tipple-chipper/
+* https://www.dl-sounds.com/royalty-free/blazer-rail-2/
+
+
+#### SFX
+* https://uppbeat.io/sfx/search/video%20game
 
 ## Milestones & Follow-up
 
