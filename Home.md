@@ -75,6 +75,10 @@ The selected solution is to have the top-level loop call into a state-machine `u
 #### SFX
 * https://uppbeat.io/sfx/search/video%20game
 
+### Localization
+
+* https://github.com/PolyglotGamedev
+
 ## Milestones & Follow-up
 
 ![Grapito milestones](https://i.ibb.co/2MJ0fwY/Suivi-projet-grapito.png)
